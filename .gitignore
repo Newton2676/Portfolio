@@ -1,2 +1,14 @@
-node_modules
-dist
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment & Vercel
+.env
+.vercel/
+
+# Logs / misc
+npm-debug.log*
+.DS_Store
+Thumbs.db
